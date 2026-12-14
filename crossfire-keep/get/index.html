@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crossfire Keep: Tower Defense You Fight In</title>
+<!-- Landing page for ads. Unlike ../play/ (the game's share link), this page never redirects:
+     ad networks disapprove landing pages that jump to another domain. It only puts the
+     visitor's own store first. -->
+<meta name="description" content="Build turrets and traps along the roads, then pick up a gun and hold the line beside them. Free on iPhone, iPad and Android.">
+<meta name="apple-itunes-app" content="app-id=6822464666">
+<meta property="og:title" content="Crossfire Keep: Tower Defense You Fight In">
+<meta property="og:description" content="Build turrets along the roads, then pick up a gun and fight beside them.">
+<meta property="og:image" content="https://elin-git.github.io/crossfire-keep/play/card.jpg">
+<link rel="canonical" href="https://elin-git.github.io/crossfire-keep/get/">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+:root { color-scheme: light dark; --ink: #1d2230; --muted: #5b6273; --bg: #f7f5f0; --button: #1d2230; --button-ink: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --ink: #e9e6df; --muted: #a3a8b5; --bg: #12151c; --button: #e9e6df; --button-ink: #12151c; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 16px 4rem; text-align: center; }
+.icon { width: 96px; height: 96px; border-radius: 21px; box-shadow: 0 4px 16px rgba(0, 0, 0, .25); }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 1rem 0 .5rem; }
+h2 { font-size: 1.25rem; margin: 0 0 .4rem; }
+p { margin: 0 0 1.5rem; color: var(--muted); }
+video, .shot { display: block; width: 100%; border-radius: 12px; margin: 0 0 1.5rem; background: #000; }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 2.5rem; }
+.stores a { display: block; min-width: 12rem; padding: .8rem 1.4rem; border-radius: 12px; background: var(--button); color: var(--button-ink); text-decoration: none; font-weight: 600; }
+.stores small { display: block; font-weight: 400; font-size: .8rem; opacity: .8; }
+section { text-align: left; margin: 0 0 2rem; }
+section p { margin-bottom: 1rem; }
+.foot { margin-top: 2.5rem; font-size: .9rem; text-align: center; }
+.foot a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<img class="icon" src="icon.png" alt="Crossfire Keep icon">
+<h1>Tower defense you fight in</h1>
+<p>Build turrets and traps along the roads, then pick up a gun and hold the line beside them. Free on iPhone, iPad and Android.</p>
+<video src="loop.mp4" poster="loop_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Gameplay: turrets on a crowd, a Titan's armor shot off, an air strike and a giant's fall"></video>
+<div class="stores" id="stores">
+<a id="apple" href="https://apps.apple.com/app/id6822464666"><small>Download on the</small>App Store</a>
+<a id="google" href="https://play.google.com/store/apps/details?id=com.evans.crossfirekeep"><small>Get it on</small>Google Play</a>
+</div>
+
+<section>
+<img class="shot" src="build.jpg" alt="Turrets and traps going up along a road from the map view" loading="lazy">
+<h2>Build the kill zone</h2>
+<p>24 turrets and 12 traps where the roads braid, cross and split. Energy is tight, so placement is everything: find the choke point, cover the gaps, catch the flyers.</p>
+</section>
+
+<section>
+<img class="shot" src="freeze.jpg" alt="First-person view among turrets on a snowy road" loading="lazy">
+<h2>Mix the elements</h2>
+<p>Soak a column with a Water Cannon, then hit it with a Tesla Coil and watch the surge arc down the line. Freeze a brute solid, then shatter it.</p>
+</section>
+
+<section>
+<img class="shot" src="giant.jpg" alt="First-person view firing at a giant machine walker" loading="lazy">
+<h2>Then step into it</h2>
+<p>13 guns, from the Assault Rifle to the Railgun and a Javelin that dives onto a giant's head. Call down air strikes and artillery. On Hard, the machines study your defense and send the next wave at its gaps.</p>
+</section>
+
+<p>90 levels in 18 worlds across three campaigns, each world ending with a giant or a boss.</p>
+<div class="stores">
+<a href="https://apps.apple.com/app/id6822464666"><small>Download on the</small>App Store</a>
+<a href="https://play.google.com/store/apps/details?id=com.evans.crossfirekeep"><small>Get it on</small>Google Play</a>
+</div>
+
+<p class="foot"><a href="ios/">iPhone and iPad</a> · <a href="android/">Android</a> · <a href="../press/">Press kit</a> · <a href="../">Support</a></p>
+</main>
+<script>
+// Android visitors see Google Play first; everyone else keeps the App Store first. No redirect.
+(function () {
+  if (/Android/.test(navigator.userAgent)) {
+    var s = document.getElementById("stores");
+    s.insertBefore(document.getElementById("google"), document.getElementById("apple"));
+  }
+})();
+</script>
+</body>
+</html>
