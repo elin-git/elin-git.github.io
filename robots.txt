@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elin-git.github.io/sitemap.xml

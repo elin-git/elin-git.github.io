@@ -1,0 +1,117 @@
+diff --git a/crossfire-keep/get/index.html b/crossfire-keep/get/index.html
+index 1d491fc..a4f9806 100644
+--- a/crossfire-keep/get/index.html
++++ b/crossfire-keep/get/index.html
+@@ -13,6 +13,52 @@
+ <meta property="og:description" content="Build turrets along the roads, then pick up a gun and fight beside them.">
+ <meta property="og:image" content="https://elin-git.github.io/crossfire-keep/play/card.jpg">
+ <link rel="canonical" href="https://elin-git.github.io/crossfire-keep/get/">
++<meta property="og:type" content="website">
++<meta property="og:url" content="https://elin-git.github.io/crossfire-keep/get/">
++<meta property="og:site_name" content="Crossfire Keep">
++<meta name="twitter:card" content="summary_large_image">
++<meta name="robots" content="max-image-preview:large">
++<script type="application/ld+json">
++{
++  "@context": "https://schema.org",
++  "@type": [
++    "VideoGame",
++    "MobileApplication"
++  ],
++  "name": "Crossfire Keep",
++  "url": "https://elin-git.github.io/crossfire-keep/get/",
++  "description": "Build turrets and traps along the roads, then pick up a gun and hold the line beside them. Free on iPhone, iPad and Android.",
++  "image": "https://elin-git.github.io/crossfire-keep/play/card.jpg",
++  "applicationCategory": "GameApplication",
++  "genre": [
++    "Tower defense",
++    "First-person shooter"
++  ],
++  "operatingSystem": "iOS 16 or later, Android",
++  "gamePlatform": [
++    "iPhone",
++    "iPad",
++    "Android"
++  ],
++  "author": {
++    "@type": "Person",
++    "name": "Evans Lin"
++  },
++  "offers": {
++    "@type": "Offer",
++    "price": "0",
++    "priceCurrency": "USD"
++  },
++  "downloadUrl": [
++    "https://apps.apple.com/app/id6822464666",
++    "https://play.google.com/store/apps/details?id=com.evans.crossfirekeep"
++  ],
++  "sameAs": [
++    "https://apps.apple.com/app/id6822464666",
++    "https://play.google.com/store/apps/details?id=com.evans.crossfirekeep"
++  ]
++}
++</script>
+ <link rel="icon" href="icon.png">
+ <link rel="apple-touch-icon" href="icon.png">
+ <style>
+diff --git a/crossfire-keep/index.html b/crossfire-keep/index.html
+index ffba3b7..71fa5ff 100644
+--- a/crossfire-keep/index.html
++++ b/crossfire-keep/index.html
+@@ -33,6 +33,7 @@ a { color: var(--link); }
+ <h2>Privacy</h2>
+ <p>Crossfire Keep has no accounts and we don't collect personal information; playing with a friend online goes through Epic Games. Read the <a href="privacy/">privacy policy</a>.</p>
+ <p>Playing on Android? See the <a href="android/">Android support page</a>.</p>
++<p>Don&apos;t have the game yet? <a href="get/">Get Crossfire Keep</a>, free on iPhone, iPad and Android.</p>
+ <p class="updated">© 2026 Evans Lin. All rights reserved.</p>
+ </main>
+ </body>
+diff --git a/crossfire-keep/press/index.html b/crossfire-keep/press/index.html
+index 06779fb..1744332 100644
+--- a/crossfire-keep/press/index.html
++++ b/crossfire-keep/press/index.html
+@@ -176,7 +176,7 @@ video, .shots img { width: 100%; height: auto; display: block; border-radius: 10
+ <figure><a href="icon.png"><img src="icon.png" alt="App icon" loading="lazy" style="max-width:12rem;border-radius:22%"></a><figcaption>App icon (1024×1024)</figcaption></figure>
+ </div>
+ 
+-<p class="note" style="margin-top:2.5rem">© 2026 Evans Lin. <a href="../">Support</a> (<a href="../android/">Android</a>) · <a href="../privacy/">Privacy policy</a> (<a href="../android/privacy/">Android</a>)</p>
++<p class="note" style="margin-top:2.5rem">© 2026 Evans Lin. <a href="../get/">Game page</a> · <a href="../">Support</a> (<a href="../android/">Android</a>) · <a href="../privacy/">Privacy policy</a> (<a href="../android/privacy/">Android</a>)</p>
+ </main>
+ </body>
+ </html>
+diff --git a/de46b4013e8b4678652e91cca1c051b5.txt b/de46b4013e8b4678652e91cca1c051b5.txt
+new file mode 100644
+index 0000000..c53ff5c
+--- /dev/null
++++ b/de46b4013e8b4678652e91cca1c051b5.txt
+@@ -0,0 +1 @@
++de46b4013e8b4678652e91cca1c051b5
+\ No newline at end of file
+diff --git a/robots.txt b/robots.txt
+new file mode 100644
+index 0000000..c555da4
+--- /dev/null
++++ b/robots.txt
+@@ -0,0 +1,4 @@
++User-agent: *
++Allow: /
++
++Sitemap: https://elin-git.github.io/sitemap.xml
+diff --git a/sitemap.xml b/sitemap.xml
+new file mode 100644
+index 0000000..a4ac46f
+--- /dev/null
++++ b/sitemap.xml
+@@ -0,0 +1,11 @@
++<?xml version="1.0" encoding="UTF-8"?>
++<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
++  <url><loc>https://elin-git.github.io/crossfire-keep/get/</loc><lastmod>2026-12-13</lastmod><priority>1.0</priority></url>
++  <url><loc>https://elin-git.github.io/crossfire-keep/get/ios/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
++  <url><loc>https://elin-git.github.io/crossfire-keep/get/android/</loc><lastmod>2026-12-13</lastmod><priority>0.8</priority></url>
++  <url><loc>https://elin-git.github.io/crossfire-keep/</loc><lastmod>2026-12-15</lastmod><priority>0.6</priority></url>
++  <url><loc>https://elin-git.github.io/crossfire-keep/press/</loc><lastmod>2026-12-15</lastmod><priority>0.5</priority></url>
++  <url><loc>https://elin-git.github.io/crossfire-keep/android/</loc><lastmod>2026-12-15</lastmod><priority>0.4</priority></url>
++  <url><loc>https://elin-git.github.io/crossfire-keep/privacy/</loc><lastmod>2026-12-15</lastmod><priority>0.2</priority></url>
++  <url><loc>https://elin-git.github.io/crossfire-keep/android/privacy/</loc><lastmod>2026-12-15</lastmod><priority>0.2</priority></url>
++</urlset>
