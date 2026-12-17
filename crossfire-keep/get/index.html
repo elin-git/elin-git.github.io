@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Crossfire Keep: Tower Defense You Fight In</title>
+<title>Crossfire Keep: First-Person Tower Defense FPS for iOS &amp; Android</title>
 <!-- Landing page for ads. Unlike ../play/ (the game's share link), this page never redirects:
      ad networks disapprove landing pages that jump to another domain. It only puts the
      visitor's own store first. -->
-<meta name="description" content="Build turrets and traps along the roads, then pick up a gun and hold the line beside them. Free on iPhone, iPad and Android.">
+<meta name="description" content="Crossfire Keep is a first-person tower defense game: build turrets and traps along the roads, then fight beside them as an FPS. Free on iPhone, iPad and Android.">
 <meta name="apple-itunes-app" content="app-id=6822464666">
-<meta property="og:title" content="Crossfire Keep: Tower Defense You Fight In">
-<meta property="og:description" content="Build turrets along the roads, then pick up a gun and fight beside them.">
+<meta property="og:title" content="Crossfire Keep: First-Person Tower Defense You Fight In">
+<meta property="og:description" content="A first-person tower defense game: build turrets along the roads, then pick up a gun and fight beside them.">
 <meta property="og:image" content="https://elin-git.github.io/crossfire-keep/play/card.jpg">
 <link rel="canonical" href="https://elin-git.github.io/crossfire-keep/get/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://elin-git.github.io/crossfire-keep/get/">
 <meta property="og:site_name" content="Crossfire Keep">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="robots" content="max-image-preview:large">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,14 +27,30 @@
   ],
   "name": "Crossfire Keep",
   "url": "https://elin-git.github.io/crossfire-keep/get/",
-  "description": "Build turrets and traps along the roads, then pick up a gun and hold the line beside them. Free on iPhone, iPad and Android.",
+  "description": "Crossfire Keep is a first-person tower defense game: build turrets and traps along the roads, then fight beside them as an FPS. Free on iPhone, iPad and Android.",
   "image": "https://elin-git.github.io/crossfire-keep/play/card.jpg",
+  "screenshot": [
+    "https://elin-git.github.io/crossfire-keep/get/build.jpg",
+    "https://elin-git.github.io/crossfire-keep/get/freeze.jpg",
+    "https://elin-git.github.io/crossfire-keep/get/giant.jpg"
+  ],
   "applicationCategory": "GameApplication",
   "genre": [
     "Tower defense",
-    "First-person shooter"
+    "First-person shooter",
+    "Strategy"
   ],
-  "operatingSystem": "iOS 16 or later, Android",
+  "keywords": "first-person tower defense, FPS tower defense, tower defense FPS, tower defense shooter, first-person shooter tower defense, co-op tower defense, mobile tower defense",
+  "playMode": [
+    "https://schema.org/SinglePlayer",
+    "https://schema.org/CoOp"
+  ],
+  "numberOfPlayers": {
+    "@type": "QuantitativeValue",
+    "minValue": 1,
+    "maxValue": 2
+  },
+  "operatingSystem": "iOS 16 or later, Android 10 or later",
   "gamePlatform": [
     "iPhone",
     "iPad",
@@ -48,6 +64,15 @@
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "USD"
+  },
+  "trailer": {
+    "@type": "VideoObject",
+    "name": "Crossfire Keep gameplay: first-person tower defense",
+    "description": "First-person tower defense gameplay: turrets on a crowd, a Titan's armor shot off, an air strike and a giant's fall.",
+    "thumbnailUrl": "https://elin-git.github.io/crossfire-keep/get/loop_poster.jpg",
+    "contentUrl": "https://elin-git.github.io/crossfire-keep/get/loop.mp4",
+    "uploadDate": "2026-12-13T17:27:05-08:00",
+    "duration": "PT26S"
   },
   "downloadUrl": [
     "https://apps.apple.com/app/id6822464666",
@@ -67,10 +92,13 @@
 body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
 main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 16px 4rem; text-align: center; }
 .icon { width: 96px; height: 96px; border-radius: 21px; box-shadow: 0 4px 16px rgba(0, 0, 0, .25); }
-h1 { font-size: 1.9rem; line-height: 1.2; margin: 1rem 0 .5rem; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 1rem 0 .5rem; text-wrap: balance; }
 h2 { font-size: 1.25rem; margin: 0 0 .4rem; }
+h3 { font-size: 1.05rem; margin: 1.25rem 0 .25rem; }
 p { margin: 0 0 1.5rem; color: var(--muted); }
-video, .shot { display: block; width: 100%; border-radius: 12px; margin: 0 0 1.5rem; background: #000; }
+.lead strong { color: var(--ink); }
+.nb { white-space: nowrap; }
+video, .shot { display: block; width: 100%; height: auto; border-radius: 12px; margin: 0 0 1.5rem; background: #000; }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-bottom: 2.5rem; }
 .stores a { display: block; min-width: 12rem; padding: .8rem 1.4rem; border-radius: 12px; background: var(--button); color: var(--button-ink); text-decoration: none; font-weight: 600; }
 .stores small { display: block; font-weight: 400; font-size: .8rem; opacity: .8; }
@@ -82,31 +110,36 @@ section p { margin-bottom: 1rem; }
 </head>
 <body>
 <main>
-<img class="icon" src="icon.png" alt="Crossfire Keep icon">
-<h1>Tower defense you fight in</h1>
-<p>Build turrets and traps along the roads, then pick up a gun and hold the line beside them. Free on iPhone, iPad and Android.</p>
-<video src="loop.mp4" poster="loop_poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Gameplay: turrets on a crowd, a Titan's armor shot off, an air strike and a giant's fall"></video>
+<img class="icon" src="icon.png" alt="Crossfire Keep app icon" width="96" height="96">
+<h1>Crossfire Keep: <span class="nb">first-person</span> tower defense</h1>
+<p class="lead"><strong>Tower defense you fight in.</strong> Build turrets and traps along the roads, then pick up a gun and hold the line beside them in first person. Free on iPhone, iPad and Android.</p>
+<video src="loop.mp4" poster="loop_poster.jpg" width="854" height="570" autoplay muted loop playsinline preload="metadata" aria-label="First-person tower defense gameplay: turrets on a crowd, a Titan's armor shot off, an air strike and a giant's fall"></video>
 <div class="stores" id="stores">
 <a id="apple" href="https://apps.apple.com/app/id6822464666"><small>Download on the</small>App Store</a>
 <a id="google" href="https://play.google.com/store/apps/details?id=com.evans.crossfirekeep"><small>Get it on</small>Google Play</a>
 </div>
 
 <section>
-<img class="shot" src="build.jpg" alt="Turrets and traps going up along a road from the map view" loading="lazy">
+<img class="shot" src="build.jpg" alt="Tower defense map view: turrets and traps going up along a road" width="1200" height="552" loading="lazy">
 <h2>Build the kill zone</h2>
 <p>24 turrets and 12 traps where the roads braid, cross and split. Energy is tight, so placement is everything: find the choke point, cover the gaps, catch the flyers.</p>
 </section>
 
 <section>
-<img class="shot" src="freeze.jpg" alt="First-person view among turrets on a snowy road" loading="lazy">
+<img class="shot" src="freeze.jpg" alt="First-person view among turrets on a snowy road" width="1200" height="552" loading="lazy">
 <h2>Mix the elements</h2>
 <p>Soak a column with a Water Cannon, then hit it with a Tesla Coil and watch the surge arc down the line. Freeze a brute solid, then shatter it.</p>
 </section>
 
 <section>
-<img class="shot" src="giant.jpg" alt="First-person view firing at a giant machine walker" loading="lazy">
+<img class="shot" src="giant.jpg" alt="First-person shooter view: firing at a giant machine walker" width="1200" height="552" loading="lazy">
 <h2>Then step into it</h2>
-<p>13 guns, from the Assault Rifle to the Railgun and a Javelin that dives onto a giant's head. Call down air strikes and artillery. On Hard, the machines study your defense and send the next wave at its gaps.</p>
+<p>Drop to the road in first person with 13 guns, from the Assault Rifle to the Railgun and a Javelin that dives onto a giant's head. It plays like an FPS: iron sights, recoil, reloads and headshots. Call down air strikes and artillery. On Hard, the machines study your defense and send the next wave at its gaps.</p>
+</section>
+
+<section>
+<h2>An FPS and a tower defense game in one</h2>
+<p>Most tower defense games keep you above the map. Crossfire Keep is a first-person tower defense game: plan the defense from the map view, then fight on the road as a first-person shooter, your turrets firing past you on both sides. Play alone, or in online co-op with a friend who builds and shoots beside you.</p>
 </section>
 
 <p>90 levels in 18 worlds across three campaigns, each world ending with a giant or a boss.</p>
@@ -114,6 +147,18 @@ section p { margin-bottom: 1rem; }
 <a href="https://apps.apple.com/app/id6822464666"><small>Download on the</small>App Store</a>
 <a href="https://play.google.com/store/apps/details?id=com.evans.crossfirekeep"><small>Get it on</small>Google Play</a>
 </div>
+
+<section>
+<h2>Questions</h2>
+<h3>Is Crossfire Keep a tower defense game or an FPS?</h3>
+<p>Both. It&apos;s an FPS tower defense hybrid: you build turrets and traps as in a tower defense game, then fight beside them in first person as in a shooter.</p>
+<h3>Is it free?</h3>
+<p>Yes. It&apos;s free to download, with in-app purchases. Every gun, turret, trap and gun part unlocks by playing.</p>
+<h3>Can I play co-op?</h3>
+<p>Yes. Two players can defend together online, each building turrets and fighting in first person.</p>
+<h3>What does it run on?</h3>
+<p>iPhone and iPad with iOS 16 or later, and Android phones and tablets with Android 10 or later.</p>
+</section>
 
 <p class="foot"><a href="ios/">iPhone and iPad</a> · <a href="android/">Android</a> · <a href="../press/">Press kit</a> · <a href="../">Support</a></p>
 </main>
